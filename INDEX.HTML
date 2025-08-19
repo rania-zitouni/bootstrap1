@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savoureux - Restaurant Gastronomique</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="text-primary">Savoureux</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary" href="#contact">Réservation</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold mb-4">Découvrez le vrai goût de la cuisine française</h1>
+                    <p class="lead mb-5">Savoureux vous propose une expérience gastronomique unique avec des ingrédients frais et locaux préparés par nos chefs étoilés.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#menu" class="btn btn-primary btn-lg px-4">Voir le menu</a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg px-4">Réservation</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image mt-5 mt-lg-0">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Restaurant Savoureux" class="img-fluid rounded-3 shadow-lg">
+                        <div class="rating-badge">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>4.9/5 (250+ avis)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="display-4 fw-bold">Notre <span class="text-primary">Histoire</span></h2>
+                <p class="lead text-muted">Découvrez la passion derrière chaque plat</p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image position-relative">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Notre restaurant" class="img-fluid rounded-3 shadow">
+                        <div class="experience-badge bg-primary text-white p-3 rounded-3 shadow">
+                            <h3 class="mb-0">15+</h3>
+                            <p class="mb-0">Ans d'expérience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-4">Une tradition culinaire depuis 2008</h3>
+                    <p class="text-muted mb-4">Fondé en 2008 par le chef étoilé Jean Dupont, Savoureux est rapidement devenu une référence de la gastronomie française à Paris. Notre philosophie est simple : des produits frais, de saison et locaux, transformés avec passion et créativité.</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-box p-4 rounded-3 h-100">
+                                <div class="icon-box bg-primary-light text-primary rounded-circle mb-3">
+                                    <i class="fas fa-utensils"></i>
+                                </div>
+                                <h5>Cuisine artisanale</h5>
+                                <p class="text-muted mb-0">Tous nos plats sont préparés à la main avec des techniques traditionnelles.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-box p-4 rounded-3 h-100">
+                                <div class="icon-box bg-primary-light text-primary rounded-circle mb-3">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                                <h5>Ingrédients frais</h5>
+                                <p class="text-muted mb-0">Nous travaillons directement avec les producteurs locaux pour une qualité optimale.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#menu" class="btn btn-primary mt-3">Découvrir notre menu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="display-4 fw-bold">Notre <span class="text-primary">Menu</span></h2>
+                <p class="lead text-muted">Découvrez nos spécialités maison</p>
+            </div>
+            <ul class="nav nav-pills justify-content-center mb-5" id="menu-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="entrees-tab" data-bs-toggle="pill" data-bs-target="#entrees" type="button" role="tab">Entrées</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="plats-tab" data-bs-toggle="pill" data-bs-target="#plats" type="button" role="tab">Plats principaux</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="desserts-tab" data-bs-toggle="pill" data-bs-target="#desserts" type="button" role="tab">Desserts</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="boissons-tab" data-bs-toggle="pill" data-bs-target="#boissons" type="button" role="tab">Boissons</button>
+                </li>
+            </ul>
+            <div class="tab-content" id="menu-tabContent">
+                <div class="tab-pane fade show active" id="entrees" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" width="100%" height="500px" alt="Tartare de saumon">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Tartare de saumon</h5>
+                                        <span class="badge bg-primary">€14</span>
+                                    </div>
+                                    <p class="card-text text-muted">Saumon frais, avocat, citron vert et aneth sur toast de seigle.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" width="100%" height="500px" alt="Foie gras maison">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Foie gras maison</h5>
+                                        <span class="badge bg-primary">€18</span>
+                                    </div>
+                                    <p class="card-text text-muted">Foie gras de canard mi-cuit, chutney de figues et pain brioché toasté.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1607532941433-304659e8198a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1378&q=80" width="100%" height="500px" alt="Salade de chèvre chaud">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Salade de chèvre chaud</h5>
+                                        <span class="badge bg-primary">€12</span>
+                                    </div>
+                                    <p class="card-text text-muted">Mélange de jeunes pousses, noix, chèvre chaud et vinaigrette au miel.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="plats" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1398&q=80" width="100%" height="500px" alt="Bœuf bourguignon">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Bœuf bourguignon</h5>
+                                        <span class="badge bg-primary">€24</span>
+                                    </div>
+                                    <p class="card-text text-muted">Bœuf mijoté au vin rouge avec carottes, oignons et champignons.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1371&q=80" width="100%" height="500px" alt="Confit de canard">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Confit de canard</h5>
+                                        <span class="badge bg-primary">€26</span>
+                                    </div>
+                                    <p class="card-text text-muted">Cuisse de canard confite, pommes de terre sarladaises et salade verte.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" width="100%" height="500px" alt="Bouillabaisse">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Bouillabaisse</h5>
+                                        <span class="badge bg-primary">€28</span>
+                                    </div>
+                                    <p class="card-text text-muted">Soupe de poissons méditerranéenne avec rouille et croûtons.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="desserts" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1557&q=80" width="100%" height="500px" alt="Crème brûlée">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Crème brûlée</h5>
+                                        <span class="badge bg-primary">€9</span>
+                                    </div>
+                                    <p class="card-text text-muted">Crème vanille avec sa couche de sucre caramélisée.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1527&q=80" width="100%" height="500px" alt="Tarte tatin">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Tarte tatin</h5>
+                                        <span class="badge bg-primary">€10</span>
+                                    </div>
+                                    <p class="card-text text-muted">Tarte renversée aux pommes caramélisées, crème fraîche.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" width="100%" height="500px" alt="Profiteroles">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Profiteroles</h5>
+                                        <span class="badge bg-primary">€11</span>
+                                    </div>
+                                    <p class="card-text text-muted">Choux garnis de glace vanille et nappés de sauce chocolat.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="boissons" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" width="100%" height="500px" alt="Vin rouge">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Château Margaux 2015</h5>
+                                        <span class="badge bg-primary">€15/verre</span>
+                                    </div>
+                                    <p class="card-text text-muted">Grand cru classé de Bordeaux, puissant et élégant.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1608270586620-248524c67de9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" width="100%" height="500px" alt="Vin blanc">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Pouilly-Fumé 2020</h5>
+                                        <span class="badge bg-primary">€12/verre</span>
+                                    </div>
+                                    <p class="card-text text-muted">Vin blanc sec de la Loire aux arômes minéraux et floraux.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="menu-item card h-100 border-0 shadow-sm">
+                                <div class="card-img-top overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1603569283847-aa295f0d016a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1528&q=80" width="100%" height="500px" alt="Cocktail">
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">Kir Royal</h5>
+                                        <span class="badge bg-primary">€10</span>
+                                    </div>
+                                    <p class="card-text text-muted">Crème de cassis et champagne, cocktail français classique.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="display-4 fw-bold">Nous <span class="text-primary">Contacter</span></h2>
+                <p class="lead text-muted">Réservez votre table ou posez-nous vos questions</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <div class="contact-info">
+                        <h3 class="fw-bold mb-4">Informations</h3>
+                        <div class="info-item d-flex mb-4">
+                            <div class="icon-box bg-primary text-white rounded-circle me-3">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Adresse</h5>
+                                <p class="text-muted mb-0">12 Rue de la Gastronomie, 75008 Paris</p>
+                            </div>
+                        </div>
+                        <div class="info-item d-flex mb-4">
+                            <div class="icon-box bg-primary text-white rounded-circle me-3">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Téléphone</h5>
+                                <p class="text-muted mb-0">+33 1 23 45 67 89</p>
+                            </div>
+                        </div>
+                        <div class="info-item d-flex mb-4">
+                            <div class="icon-box bg-primary text-white rounded-circle me-3">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Email</h5>
+                                <p class="text-muted mb-0">contact@savoureux.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item d-flex mb-4">
+                            <div class="icon-box bg-primary text-white rounded-circle me-3">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Horaires</h5>
+                                <p class="text-muted mb-0">Lundi - Samedi: 12h - 14h30 & 19h - 22h30</p>
+                                <p class="text-muted mb-0">Dimanche: Fermé</p>
+                            </div>
+                        </div>
+                        <div class="social-links mt-4">
+                            <a href="#" class="text-primary me-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="text-primary me-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-primary me-3"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-primary"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-form bg-white p-4 p-lg-5 shadow-sm rounded-3">
+                        <h3 class="fw-bold mb-4">Formulaire de réservation</h3>
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <label for="name" class="form-label">Nom complet</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <label for="phone" class="form-label">Téléphone</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <label for="guests" class="form-label">Nombre de personnes</label>
+                                    <select class="form-select" id="guests">
+                                        <option value="1">1 personne</option>
+                                        <option value="2">2 personnes</option>
+                                        <option value="3">3 personnes</option>
+                                        <option value="4">4 personnes</option>
+                                        <option value="5">5+ personnes</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <label for="date" class="form-label">Date</label>
+                                    <input type="date" class="form-control" id="date" required>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <label for="time" class="form-label">Heure</label>
+                                    <input type="time" class="form-control" id="time" required>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label">Demandes spéciales</label>
+                                <textarea class="form-control" id="message" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-3">Réserver maintenant</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="fw-bold mb-4">Savoureux</h3>
+                    <p>Restaurant gastronomique proposant une cuisine française traditionnelle revisitée avec des produits frais et locaux.</p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-4">Liens</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-white text-decoration-none">Accueil</a></li>
+                        <li class="mb-2"><a href="#about" class="text-white text-decoration-none">À propos</a></li>
+                        <li class="mb-2"><a href="#menu" class="text-white text-decoration-none">Menu</a></li>
+                        <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-4">Heures d'ouverture</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">Lundi - Vendredi: 12h - 14h30 & 19h - 22h30</li>
+                        <li class="mb-2">Samedi: 12h - 15h & 19h - 23h</li>
+                        <li>Dimanche: Fermé</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-4">Newsletter</h5>
+                    <p>Abonnez-vous pour recevoir nos offres spéciales et actualités.</p>
+                    <form class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Votre email">
+                            <button class="btn btn-primary" type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Savoureux. Tous droits réservés.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Conçu avec <i class="fas fa-heart text-danger"></i> par Rania Zitouni</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top btn btn-primary rounded-circle shadow">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
